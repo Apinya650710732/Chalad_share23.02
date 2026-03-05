@@ -214,7 +214,7 @@ const CreatePost = () => {
       };
 
       await axios.post("/posts", postData, { withCredentials: true });
-      notifySuccess("โพสต์สำเร็จ ✅", 3000);
+      notifySuccess("โพสต์สำเร็จ ", 5000);
       if (navTimerRef.current) clearTimeout(navTimerRef.current);
       navTimerRef.current = setTimeout(() => {
         handleCancel();
